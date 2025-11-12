@@ -1,0 +1,11 @@
+node_modules
+dist
+badges
+poker.sqlite*
+.env
+bot-keypair.json
+.git
+.gitignore
+Dockerfile
+docker-compose.yml
+

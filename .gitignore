@@ -1,0 +1,12 @@
+# secrets & env
+.env
+*.env.*
+bot-keypair.json
+
+# data/output
+poker.sqlite
+badges/
+
+# dependencies/build
+node_modules/
+dist/
